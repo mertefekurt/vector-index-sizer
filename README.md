@@ -1,5 +1,7 @@
 # vector-index-sizer
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check vector-index-sizer`. This repository is archived.
+
 Estimate vector index footprint and flag capacity risks from planning notes.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
